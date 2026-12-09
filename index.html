@@ -23,6 +23,7 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            gap: 15px;
             border-bottom: 2px solid #d4a72c;
         }
 
@@ -55,6 +56,13 @@
             font-size: 10px;
         }
 
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
         nav {
             display: flex;
             flex-wrap: wrap;
@@ -67,6 +75,22 @@
         }
 
         nav a:hover { color: #f5bd32; }
+
+        .language-box {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: #f5bd32;
+        }
+
+        .language-box select {
+            padding: 9px;
+            border: 1px solid #d4a72c;
+            border-radius: 6px;
+            background: #171717;
+            color: white;
+            cursor: pointer;
+        }
 
         .hero {
             padding: 90px 20px;
@@ -191,7 +215,10 @@
         @media (max-width: 600px) {
             header {
                 justify-content: center;
-                gap: 20px;
+            }
+
+            .header-right {
+                justify-content: center;
             }
 
             nav { justify-content: center; }
@@ -212,53 +239,63 @@
         </div>
     </div>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#services">Our Services</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-right">
+        <nav>
+            <a href="#home" data-i18n="home">Home</a>
+            <a href="#about" data-i18n="aboutLink">About Us</a>
+            <a href="#services" data-i18n="servicesLink">Our Services</a>
+            <a href="#contact" data-i18n="contactLink">Contact</a>
+        </nav>
+
+        <div class="language-box">
+            <span>🌐</span>
+            <select id="languageSelect" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+            </select>
+        </div>
+    </div>
 </header>
 
 <section class="hero" id="home">
-    <h1>WELCOME TO <span class="gold">PIXELBRIDGE</span></h1>
-    <h2>Connecting Businesses to the Digital World</h2>
-    <p>We create beautiful websites and digital solutions for businesses.</p>
-    <a class="button" href="#contact">Contact Us</a>
+    <h1 data-i18n="welcome">WELCOME TO <span class="gold">PIXELBRIDGE</span></h1>
+    <h2 data-i18n="tagline">Connecting Businesses to the Digital World</h2>
+    <p data-i18n="intro">We create beautiful websites and digital solutions for businesses.</p>
+    <a class="button" href="#contact" data-i18n="contactUs">Contact Us</a>
 </section>
 
 <section class="services" id="services">
-    <h2>OUR SERVICES</h2>
-    <p>We help businesses grow through digital solutions.</p>
+    <h2 data-i18n="servicesTitle">OUR SERVICES</h2>
+    <p data-i18n="servicesIntro">We help businesses grow through digital solutions.</p>
 
     <div class="service-container">
 
         <div class="service-box">
-            <h3>Website Design</h3>
-            <p>Beautiful and professional websites for businesses.</p>
+            <h3 data-i18n="websiteTitle">Website Design</h3>
+            <p data-i18n="websiteText">Beautiful and professional websites for businesses.</p>
         </div>
 
         <div class="service-box">
-            <h3>Graphic Design</h3>
-            <p>Attractive flyers, posters and business designs.</p>
+            <h3 data-i18n="graphicTitle">Graphic Design</h3>
+            <p data-i18n="graphicText">Attractive flyers, posters and business designs.</p>
         </div>
 
         <div class="service-box">
-            <h3>Social Media</h3>
-            <p>Helping businesses build their online presence.</p>
+            <h3 data-i18n="socialTitle">Social Media</h3>
+            <p data-i18n="socialText">Helping businesses build their online presence.</p>
         </div>
 
         <div class="service-box">
-            <h3>Online Stores</h3>
-            <p>Helping businesses showcase and sell products online.</p>
+            <h3 data-i18n="storeTitle">Online Stores</h3>
+            <p data-i18n="storeText">Helping businesses showcase and sell products online.</p>
         </div>
 
     </div>
 </section>
 
 <section class="about" id="about">
-    <h2>ABOUT PIXELBRIDGE</h2>
-    <p>
+    <h2 data-i18n="aboutTitle">ABOUT PIXELBRIDGE</h2>
+    <p data-i18n="aboutText">
         PixelBridge Digital Studio helps businesses establish
         and grow their online presence through creative
         digital solutions.
@@ -266,66 +303,185 @@
 </section>
 
 <section class="contact" id="contact">
-    <h2>LET'S WORK TOGETHER</h2>
-    <p>Ready to take your business online? Get in touch with us.</p>
+    <h2 data-i18n="contactTitle">LET'S WORK TOGETHER</h2>
+    <p data-i18n="contactIntro">Ready to take your business online? Get in touch with us.</p>
 
     <form class="contact-form" id="contactForm">
 
-        <label for="name">Your Name</label>
+        <label for="name" data-i18n="nameLabel">Your Name</label>
         <input type="text" id="name"
+               data-placeholder="namePlaceholder"
                placeholder="Enter your name" required>
 
-        <label for="email">Your Email</label>
+        <label for="email" data-i18n="emailLabel">Your Email</label>
         <input type="email" id="email"
+               data-placeholder="emailPlaceholder"
                placeholder="Enter your email" required>
 
-        <label for="message">How can we help you?</label>
+        <label for="message" data-i18n="messageLabel">How can we help you?</label>
         <textarea id="message"
+                  data-placeholder="messagePlaceholder"
                   placeholder="Tell us about your project..."
                   required></textarea>
 
-        <button class="button" type="submit">
+        <button class="button" type="submit" data-i18n="sendButton">
             Send Enquiry
         </button>
 
     </form>
 
-    <p>Or contact us directly on WhatsApp:</p>
+    <p data-i18n="whatsappIntro">Or contact us directly on WhatsApp:</p>
 
     <a class="button whatsapp-button"
        href="https://wa.me/2290159535505?text=Hello%20PixelBridge%2C%20I%20am%20interested%20in%20your%20services."
-       target="_blank">
+       target="_blank" rel="noopener noreferrer"
+       data-i18n="whatsappButton">
         Chat With Us on WhatsApp
     </a>
 </section>
 
 <footer>
-    © 2026 PixelBridge Digital Studio. All Rights Reserved.
+    <span data-i18n="copyright">© 2026 PixelBridge Digital Studio. All Rights Reserved.</span>
     <p>WhatsApp: +229 01 59 53 55 05</p>
 </footer>
 
 <script>
-    document.getElementById("contactForm").addEventListener("submit", function(event) {
 
-        event.preventDefault();
+var translations = {
 
-        var name = document.getElementById("name").value;
-        var email = document.getElementById("email").value;
-        var message = document.getElementById("message").value;
+    en: {
+        home: "Home",
+        aboutLink: "About Us",
+        servicesLink: "Our Services",
+        contactLink: "Contact",
+        welcome: 'WELCOME TO <span class="gold">PIXELBRIDGE</span>',
+        tagline: "Connecting Businesses to the Digital World",
+        intro: "We create beautiful websites and digital solutions for businesses.",
+        contactUs: "Contact Us",
+        servicesTitle: "OUR SERVICES",
+        servicesIntro: "We help businesses grow through digital solutions.",
+        websiteTitle: "Website Design",
+        websiteText: "Beautiful and professional websites for businesses.",
+        graphicTitle: "Graphic Design",
+        graphicText: "Attractive flyers, posters and business designs.",
+        socialTitle: "Social Media",
+        socialText: "Helping businesses build their online presence.",
+        storeTitle: "Online Stores",
+        storeText: "Helping businesses showcase and sell products online.",
+        aboutTitle: "ABOUT PIXELBRIDGE",
+        aboutText: "PixelBridge Digital Studio helps businesses establish and grow their online presence through creative digital solutions.",
+        contactTitle: "LET'S WORK TOGETHER",
+        contactIntro: "Ready to take your business online? Get in touch with us.",
+        nameLabel: "Your Name",
+        namePlaceholder: "Enter your name",
+        emailLabel: "Your Email",
+        emailPlaceholder: "Enter your email",
+        messageLabel: "How can we help you?",
+        messagePlaceholder: "Tell us about your project...",
+        sendButton: "Send Enquiry",
+        whatsappIntro: "Or contact us directly on WhatsApp:",
+        whatsappButton: "Chat With Us on WhatsApp",
+        copyright: "© 2026 PixelBridge Digital Studio. All Rights Reserved.",
+        whatsappGreeting: "Hello PixelBridge Digital Studio!",
+        customerName: "My name is:",
+        customerEmail: "My email is:",
+        customerMessage: "My enquiry:"
+    },
 
-        var whatsappMessage =
-            "Hello PixelBridge Digital Studio!" +
-            "\n\nMy name is: " + name +
-            "\nMy email is: " + email +
-            "\n\nMy enquiry:\n" + message;
+    fr: {
+        home: "Accueil",
+        aboutLink: "À propos",
+        servicesLink: "Nos services",
+        contactLink: "Contact",
+        welcome: 'BIENVENUE CHEZ <span class="gold">PIXELBRIDGE</span>',
+        tagline: "Connecter les entreprises au monde numérique",
+        intro: "Nous créons de beaux sites web et des solutions numériques pour les entreprises.",
+        contactUs: "Contactez-nous",
+        servicesTitle: "NOS SERVICES",
+        servicesIntro: "Nous aidons les entreprises à se développer grâce aux solutions numériques.",
+        websiteTitle: "Création de sites web",
+        websiteText: "Des sites web beaux et professionnels pour les entreprises.",
+        graphicTitle: "Design graphique",
+        graphicText: "Des flyers, affiches et supports professionnels attrayants.",
+        socialTitle: "Réseaux sociaux",
+        socialText: "Nous aidons les entreprises à développer leur présence en ligne.",
+        storeTitle: "Boutiques en ligne",
+        storeText: "Nous aidons les entreprises à présenter et vendre leurs produits en ligne.",
+        aboutTitle: "À PROPOS DE PIXELBRIDGE",
+        aboutText: "PixelBridge Digital Studio aide les entreprises à établir et développer leur présence en ligne grâce à des solutions numériques créatives.",
+        contactTitle: "TRAVAILLONS ENSEMBLE",
+        contactIntro: "Prêt à développer votre activité en ligne ? Contactez-nous.",
+        nameLabel: "Votre nom",
+        namePlaceholder: "Entrez votre nom",
+        emailLabel: "Votre adresse e-mail",
+        emailPlaceholder: "Entrez votre adresse e-mail",
+        messageLabel: "Comment pouvons-nous vous aider ?",
+        messagePlaceholder: "Parlez-nous de votre projet...",
+        sendButton: "Envoyer la demande",
+        whatsappIntro: "Ou contactez-nous directement sur WhatsApp :",
+        whatsappButton: "Discutez avec nous sur WhatsApp",
+        copyright: "© 2026 PixelBridge Digital Studio. Tous droits réservés.",
+        whatsappGreeting: "Bonjour PixelBridge Digital Studio !",
+        customerName: "Je m'appelle :",
+        customerEmail: "Mon adresse e-mail :",
+        customerMessage: "Ma demande :"
+    }
 
-        var whatsappURL =
-            "https://wa.me/2290159535505?text=" +
-            encodeURIComponent(whatsappMessage);
+};
 
-        window.open(whatsappURL, "_blank");
+var currentLanguage = "en";
 
+function changeLanguage(language) {
+
+    currentLanguage = language;
+
+    var words = translations[language];
+
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-i18n]").forEach(function(element) {
+        var key = element.getAttribute("data-i18n");
+
+        if (words[key]) {
+            element.innerHTML = words[key];
+        }
     });
+
+    document.querySelectorAll("[data-placeholder]").forEach(function(element) {
+        var key = element.getAttribute("data-placeholder");
+
+        if (words[key]) {
+            element.placeholder = words[key];
+        }
+    });
+
+    document.title = "PixelBridge Digital Studio";
+}
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    var words = translations[currentLanguage];
+
+    var name = document.getElementById("name").value;
+    var email = document.getElementById("email").value;
+    var message = document.getElementById("message").value;
+
+    var whatsappMessage =
+        words.whatsappGreeting +
+        "\n\n" + words.customerName + " " + name +
+        "\n" + words.customerEmail + " " + email +
+        "\n\n" + words.customerMessage + "\n" + message;
+
+    var whatsappURL =
+        "https://wa.me/2290159535505?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+
+});
+
 </script>
 
 </body>
