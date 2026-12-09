@@ -2,230 +2,223 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>PixelBridge Digital Studio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>PixelBridge Digital Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * { box-sizing: border-box; }
+<style>
+* { box-sizing: border-box; }
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #080808;
-            color: white;
-        }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
 
-        header {
-            background: #111;
-            padding: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-            border-bottom: 2px solid #d4a72c;
-        }
+header {
+    background: #111;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #d4a72c;
+}
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
 
-        .logo-mark {
-            font-size: 38px;
-            font-weight: bold;
-            color: #f5bd32;
-            border: 2px solid #f5bd32;
-            padding: 5px 13px;
-            border-radius: 8px;
-        }
+.logo-mark {
+    font-size: 38px;
+    font-weight: bold;
+    color: #f5bd32;
+    border: 2px solid #f5bd32;
+    padding: 5px 13px;
+    border-radius: 8px;
+}
 
-        .logo-text {
-            font-size: 22px;
-            font-weight: bold;
-        }
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+}
 
-        .logo-text span { color: #f5bd32; }
+.logo-text span { color: #f5bd32; }
 
-        .logo small {
-            display: block;
-            color: #ccc;
-            letter-spacing: 3px;
-            font-size: 10px;
-        }
+.logo small {
+    display: block;
+    color: #ccc;
+    letter-spacing: 3px;
+    font-size: 10px;
+}
 
-        .header-right {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 18px;
-        }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+}
 
-        nav a:hover { color: #f5bd32; }
+nav a:hover { color: #f5bd32; }
 
-        .language-box {
-            display: flex;
-            align-items: center;
-            gap: 7px;
-            color: #f5bd32;
-        }
+.language-box {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #f5bd32;
+}
 
-        .language-box select {
-            padding: 9px;
-            border: 1px solid #d4a72c;
-            border-radius: 6px;
-            background: #171717;
-            color: white;
-            cursor: pointer;
-        }
+.language-box select {
+    padding: 9px;
+    border: 1px solid #d4a72c;
+    border-radius: 6px;
+    background: #171717;
+    color: white;
+    cursor: pointer;
+}
 
-        .hero {
-            padding: 90px 20px;
-            text-align: center;
-            background: #151515;
-        }
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    background: #151515;
+}
 
-        .hero h1 { font-size: 42px; }
+.hero h1 { font-size: 42px; }
 
-        .gold { color: #f5bd32; }
+.gold { color: #f5bd32; }
 
-        .hero h2 { color: #f5bd32; }
+.hero h2 { color: #f5bd32; }
 
-        p {
-            color: #ddd;
-            line-height: 1.7;
-        }
+p {
+    color: #ddd;
+    line-height: 1.7;
+}
 
-        .button {
-            display: inline-block;
-            background: #f5bd32;
-            color: #080808;
-            padding: 14px 28px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 10px 5px;
-            border: none;
-            cursor: pointer;
-        }
+.button {
+    display: inline-block;
+    background: #f5bd32;
+    color: #080808;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px 5px;
+    border: none;
+    cursor: pointer;
+}
 
-        .button:hover { background: white; }
+.button:hover { background: white; }
 
-        .whatsapp-button {
-            background: #25D366;
-            color: #080808;
-        }
+.whatsapp-button {
+    background: #25D366;
+    color: #080808;
+}
 
-        .whatsapp-button:hover { background: #8df0ae; }
+.whatsapp-button:hover { background: #8df0ae; }
 
-        .services {
-            padding: 55px 20px;
-            text-align: center;
-        }
+.services {
+    padding: 55px 20px;
+    text-align: center;
+}
 
-        .services h2, .about h2, .contact h2 {
-            color: #f5bd32;
-            font-size: 30px;
-        }
+.services h2, .about h2, .contact h2 {
+    color: #f5bd32;
+    font-size: 30px;
+}
 
-        .service-container {
-            max-width: 1000px;
-            margin: 30px auto;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-        }
+.service-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
 
-        .service-box {
-            background: #171717;
-            border: 1px solid #d4a72c;
-            border-radius: 10px;
-            padding: 25px;
-            width: 220px;
-        }
+.service-box {
+    background: #171717;
+    border: 1px solid #d4a72c;
+    border-radius: 10px;
+    padding: 25px;
+    width: 220px;
+}
 
-        .service-box h3 { color: #f5bd32; }
+.service-box h3 { color: #f5bd32; }
 
-        .about {
-            background: #151515;
-            padding: 55px 20px;
-            text-align: center;
-        }
+.about {
+    background: #151515;
+    padding: 55px 20px;
+    text-align: center;
+}
 
-        .about p {
-            max-width: 700px;
-            margin: auto;
-        }
+.about p {
+    max-width: 700px;
+    margin: auto;
+}
 
-        .contact {
-            padding: 55px 20px;
-            text-align: center;
-        }
+.contact {
+    padding: 55px 20px;
+    text-align: center;
+}
 
-        .contact-form {
-            max-width: 500px;
-            margin: 25px auto;
-            text-align: left;
-        }
+.contact-form {
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: left;
+}
 
-        .contact-form label {
-            display: block;
-            margin: 15px 0 7px;
-            color: #f5bd32;
-        }
+.contact-form label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #f5bd32;
+}
 
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 13px;
-            border: 1px solid #d4a72c;
-            border-radius: 6px;
-            background: #171717;
-            color: white;
-            font-size: 16px;
-        }
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4a72c;
+    border-radius: 6px;
+    background: #171717;
+    color: white;
+    font-size: 16px;
+}
 
-        .contact-form textarea {
-            height: 120px;
-            resize: vertical;
-        }
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
 
-        footer {
-            background: #111;
-            border-top: 2px solid #d4a72c;
-            padding: 22px;
-            text-align: center;
-            color: #ccc;
-        }
+footer {
+    background: #111;
+    border-top: 2px solid #d4a72c;
+    padding: 22px;
+    text-align: center;
+    color: #ccc;
+}
 
-        @media (max-width: 600px) {
-            header {
-                justify-content: center;
-            }
-
-            .header-right {
-                justify-content: center;
-            }
-
-            nav { justify-content: center; }
-
-            .hero h1 { font-size: 32px; }
-        }
-    </style>
+@media (max-width: 600px) {
+    header { justify-content: center; }
+    .header-right { justify-content: center; }
+    nav { justify-content: center; }
+    .hero h1 { font-size: 32px; }
+}
+</style>
 </head>
 
 <body>
@@ -252,6 +245,7 @@
             <select id="languageSelect" onchange="changeLanguage(this.value)">
                 <option value="en">English</option>
                 <option value="fr">Français</option>
+                <option value="pt">Português</option>
             </select>
         </div>
     </div>
@@ -269,7 +263,6 @@
     <p data-i18n="servicesIntro">We help businesses grow through digital solutions.</p>
 
     <div class="service-container">
-
         <div class="service-box">
             <h3 data-i18n="websiteTitle">Website Design</h3>
             <p data-i18n="websiteText">Beautiful and professional websites for businesses.</p>
@@ -289,7 +282,6 @@
             <h3 data-i18n="storeTitle">Online Stores</h3>
             <p data-i18n="storeText">Helping businesses showcase and sell products online.</p>
         </div>
-
     </div>
 </section>
 
@@ -307,7 +299,6 @@
     <p data-i18n="contactIntro">Ready to take your business online? Get in touch with us.</p>
 
     <form class="contact-form" id="contactForm">
-
         <label for="name" data-i18n="nameLabel">Your Name</label>
         <input type="text" id="name"
                data-placeholder="namePlaceholder"
@@ -327,7 +318,6 @@
         <button class="button" type="submit" data-i18n="sendButton">
             Send Enquiry
         </button>
-
     </form>
 
     <p data-i18n="whatsappIntro">Or contact us directly on WhatsApp:</p>
@@ -346,93 +336,130 @@
 </footer>
 
 <script>
-
 var translations = {
 
-    en: {
-        home: "Home",
-        aboutLink: "About Us",
-        servicesLink: "Our Services",
-        contactLink: "Contact",
-        welcome: 'WELCOME TO <span class="gold">PIXELBRIDGE</span>',
-        tagline: "Connecting Businesses to the Digital World",
-        intro: "We create beautiful websites and digital solutions for businesses.",
-        contactUs: "Contact Us",
-        servicesTitle: "OUR SERVICES",
-        servicesIntro: "We help businesses grow through digital solutions.",
-        websiteTitle: "Website Design",
-        websiteText: "Beautiful and professional websites for businesses.",
-        graphicTitle: "Graphic Design",
-        graphicText: "Attractive flyers, posters and business designs.",
-        socialTitle: "Social Media",
-        socialText: "Helping businesses build their online presence.",
-        storeTitle: "Online Stores",
-        storeText: "Helping businesses showcase and sell products online.",
-        aboutTitle: "ABOUT PIXELBRIDGE",
-        aboutText: "PixelBridge Digital Studio helps businesses establish and grow their online presence through creative digital solutions.",
-        contactTitle: "LET'S WORK TOGETHER",
-        contactIntro: "Ready to take your business online? Get in touch with us.",
-        nameLabel: "Your Name",
-        namePlaceholder: "Enter your name",
-        emailLabel: "Your Email",
-        emailPlaceholder: "Enter your email",
-        messageLabel: "How can we help you?",
-        messagePlaceholder: "Tell us about your project...",
-        sendButton: "Send Enquiry",
-        whatsappIntro: "Or contact us directly on WhatsApp:",
-        whatsappButton: "Chat With Us on WhatsApp",
-        copyright: "© 2026 PixelBridge Digital Studio. All Rights Reserved.",
-        whatsappGreeting: "Hello PixelBridge Digital Studio!",
-        customerName: "My name is:",
-        customerEmail: "My email is:",
-        customerMessage: "My enquiry:"
-    },
+en: {
+    home: "Home",
+    aboutLink: "About Us",
+    servicesLink: "Our Services",
+    contactLink: "Contact",
+    welcome: 'WELCOME TO <span class="gold">PIXELBRIDGE</span>',
+    tagline: "Connecting Businesses to the Digital World",
+    intro: "We create beautiful websites and digital solutions for businesses.",
+    contactUs: "Contact Us",
+    servicesTitle: "OUR SERVICES",
+    servicesIntro: "We help businesses grow through digital solutions.",
+    websiteTitle: "Website Design",
+    websiteText: "Beautiful and professional websites for businesses.",
+    graphicTitle: "Graphic Design",
+    graphicText: "Attractive flyers, posters and business designs.",
+    socialTitle: "Social Media",
+    socialText: "Helping businesses build their online presence.",
+    storeTitle: "Online Stores",
+    storeText: "Helping businesses showcase and sell products online.",
+    aboutTitle: "ABOUT PIXELBRIDGE",
+    aboutText: "PixelBridge Digital Studio helps businesses establish and grow their online presence through creative digital solutions.",
+    contactTitle: "LET'S WORK TOGETHER",
+    contactIntro: "Ready to take your business online? Get in touch with us.",
+    nameLabel: "Your Name",
+    namePlaceholder: "Enter your name",
+    emailLabel: "Your Email",
+    emailPlaceholder: "Enter your email",
+    messageLabel: "How can we help you?",
+    messagePlaceholder: "Tell us about your project...",
+    sendButton: "Send Enquiry",
+    whatsappIntro: "Or contact us directly on WhatsApp:",
+    whatsappButton: "Chat With Us on WhatsApp",
+    copyright: "© 2026 PixelBridge Digital Studio. All Rights Reserved.",
+    whatsappGreeting: "Hello PixelBridge Digital Studio!",
+    customerName: "My name is:",
+    customerEmail: "My email is:",
+    customerMessage: "My enquiry:"
+},
 
-    fr: {
-        home: "Accueil",
-        aboutLink: "À propos",
-        servicesLink: "Nos services",
-        contactLink: "Contact",
-        welcome: 'BIENVENUE CHEZ <span class="gold">PIXELBRIDGE</span>',
-        tagline: "Connecter les entreprises au monde numérique",
-        intro: "Nous créons de beaux sites web et des solutions numériques pour les entreprises.",
-        contactUs: "Contactez-nous",
-        servicesTitle: "NOS SERVICES",
-        servicesIntro: "Nous aidons les entreprises à se développer grâce aux solutions numériques.",
-        websiteTitle: "Création de sites web",
-        websiteText: "Des sites web beaux et professionnels pour les entreprises.",
-        graphicTitle: "Design graphique",
-        graphicText: "Des flyers, affiches et supports professionnels attrayants.",
-        socialTitle: "Réseaux sociaux",
-        socialText: "Nous aidons les entreprises à développer leur présence en ligne.",
-        storeTitle: "Boutiques en ligne",
-        storeText: "Nous aidons les entreprises à présenter et vendre leurs produits en ligne.",
-        aboutTitle: "À PROPOS DE PIXELBRIDGE",
-        aboutText: "PixelBridge Digital Studio aide les entreprises à établir et développer leur présence en ligne grâce à des solutions numériques créatives.",
-        contactTitle: "TRAVAILLONS ENSEMBLE",
-        contactIntro: "Prêt à développer votre activité en ligne ? Contactez-nous.",
-        nameLabel: "Votre nom",
-        namePlaceholder: "Entrez votre nom",
-        emailLabel: "Votre adresse e-mail",
-        emailPlaceholder: "Entrez votre adresse e-mail",
-        messageLabel: "Comment pouvons-nous vous aider ?",
-        messagePlaceholder: "Parlez-nous de votre projet...",
-        sendButton: "Envoyer la demande",
-        whatsappIntro: "Ou contactez-nous directement sur WhatsApp :",
-        whatsappButton: "Discutez avec nous sur WhatsApp",
-        copyright: "© 2026 PixelBridge Digital Studio. Tous droits réservés.",
-        whatsappGreeting: "Bonjour PixelBridge Digital Studio !",
-        customerName: "Je m'appelle :",
-        customerEmail: "Mon adresse e-mail :",
-        customerMessage: "Ma demande :"
-    }
+fr: {
+    home: "Accueil",
+    aboutLink: "À propos",
+    servicesLink: "Nos services",
+    contactLink: "Contact",
+    welcome: 'BIENVENUE CHEZ <span class="gold">PIXELBRIDGE</span>',
+    tagline: "Connecter les entreprises au monde numérique",
+    intro: "Nous créons de beaux sites web et des solutions numériques pour les entreprises.",
+    contactUs: "Contactez-nous",
+    servicesTitle: "NOS SERVICES",
+    servicesIntro: "Nous aidons les entreprises à se développer grâce aux solutions numériques.",
+    websiteTitle: "Création de sites web",
+    websiteText: "Des sites web beaux et professionnels pour les entreprises.",
+    graphicTitle: "Design graphique",
+    graphicText: "Des flyers, affiches et supports professionnels attrayants.",
+    socialTitle: "Réseaux sociaux",
+    socialText: "Nous aidons les entreprises à développer leur présence en ligne.",
+    storeTitle: "Boutiques en ligne",
+    storeText: "Nous aidons les entreprises à présenter et vendre leurs produits en ligne.",
+    aboutTitle: "À PROPOS DE PIXELBRIDGE",
+    aboutText: "PixelBridge Digital Studio aide les entreprises à établir et développer leur présence en ligne grâce à des solutions numériques créatives.",
+    contactTitle: "TRAVAILLONS ENSEMBLE",
+    contactIntro: "Prêt à développer votre activité en ligne ? Contactez-nous.",
+    nameLabel: "Votre nom",
+    namePlaceholder: "Entrez votre nom",
+    emailLabel: "Votre adresse e-mail",
+    emailPlaceholder: "Entrez votre adresse e-mail",
+    messageLabel: "Comment pouvons-nous vous aider ?",
+    messagePlaceholder: "Parlez-nous de votre projet...",
+    sendButton: "Envoyer la demande",
+    whatsappIntro: "Ou contactez-nous directement sur WhatsApp :",
+    whatsappButton: "Discutez avec nous sur WhatsApp",
+    copyright: "© 2026 PixelBridge Digital Studio. Tous droits réservés.",
+    whatsappGreeting: "Bonjour PixelBridge Digital Studio !",
+    customerName: "Je m'appelle :",
+    customerEmail: "Mon adresse e-mail :",
+    customerMessage: "Ma demande :"
+},
+
+pt: {
+    home: "Início",
+    aboutLink: "Sobre nós",
+    servicesLink: "Nossos serviços",
+    contactLink: "Contato",
+    welcome: 'BEM-VINDO À <span class="gold">PIXELBRIDGE</span>',
+    tagline: "Conectando empresas ao mundo digital",
+    intro: "Criamos sites modernos e soluções digitais para empresas.",
+    contactUs: "Fale conosco",
+    servicesTitle: "NOSSOS SERVIÇOS",
+    servicesIntro: "Ajudamos empresas a crescer através de soluções digitais.",
+    websiteTitle: "Criação de sites",
+    websiteText: "Sites bonitos e profissionais para empresas.",
+    graphicTitle: "Design gráfico",
+    graphicText: "Flyers, cartazes e materiais gráficos atraentes.",
+    socialTitle: "Redes sociais",
+    socialText: "Ajudamos empresas a fortalecer sua presença online.",
+    storeTitle: "Lojas virtuais",
+    storeText: "Ajudamos empresas a apresentar e vender produtos online.",
+    aboutTitle: "SOBRE A PIXELBRIDGE",
+    aboutText: "A PixelBridge Digital Studio ajuda empresas a estabelecer e expandir sua presença online através de soluções digitais criativas.",
+    contactTitle: "VAMOS TRABALHAR JUNTOS",
+    contactIntro: "Pronto para levar sua empresa para o mundo digital? Entre em contato conosco.",
+    nameLabel: "Seu nome",
+    namePlaceholder: "Digite seu nome",
+    emailLabel: "Seu e-mail",
+    emailPlaceholder: "Digite seu e-mail",
+    messageLabel: "Como podemos ajudar?",
+    messagePlaceholder: "Conte-nos sobre seu projeto...",
+    sendButton: "Enviar mensagem",
+    whatsappIntro: "Ou entre em contato diretamente pelo WhatsApp:",
+    whatsappButton: "Converse conosco pelo WhatsApp",
+    copyright: "© 2026 PixelBridge Digital Studio. Todos os direitos reservados.",
+    whatsappGreeting: "Olá, PixelBridge Digital Studio!",
+    customerName: "Meu nome é:",
+    customerEmail: "Meu e-mail é:",
+    customerMessage: "Minha mensagem:"
+}
 
 };
 
 var currentLanguage = "en";
 
 function changeLanguage(language) {
-
     currentLanguage = language;
 
     var words = translations[language];
@@ -459,7 +486,6 @@ function changeLanguage(language) {
 }
 
 document.getElementById("contactForm").addEventListener("submit", function(event) {
-
     event.preventDefault();
 
     var words = translations[currentLanguage];
@@ -479,9 +505,7 @@ document.getElementById("contactForm").addEventListener("submit", function(event
         encodeURIComponent(whatsappMessage);
 
     window.open(whatsappURL, "_blank");
-
 });
-
 </script>
 
 </body>
