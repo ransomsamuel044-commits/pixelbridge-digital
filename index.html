@@ -136,7 +136,7 @@ p {
     text-align: center;
 }
 
-.services h2, .about h2, .contact h2 {
+.services h2, .about h2, .contact h2, .portfolio h2 {
     color: #f5bd32;
     font-size: 30px;
 }
@@ -169,6 +169,62 @@ p {
 .about p {
     max-width: 700px;
     margin: auto;
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio {
+    padding: 60px 20px;
+    text-align: center;
+    background: #080808;
+}
+
+.portfolio-container {
+    max-width: 900px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.portfolio-card {
+    width: 100%;
+    max-width: 430px;
+    background: #171717;
+    border: 1px solid #d4a72c;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.portfolio-card h3 {
+    color: #f5bd32;
+}
+
+.portfolio-preview {
+    background: #292018;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portfolio-preview img {
+    display: block;
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.coming-soon {
+    border: 1px dashed #d4a72c;
+    border-radius: 8px;
+    padding: 55px 15px;
+    color: #f5bd32;
+    font-weight: bold;
 }
 
 .contact {
@@ -237,6 +293,7 @@ footer {
             <a href="#home" data-i18n="home">Home</a>
             <a href="#about" data-i18n="aboutLink">About Us</a>
             <a href="#services" data-i18n="servicesLink">Our Services</a>
+            <a href="#portfolio" data-i18n="portfolioLink">Portfolio</a>
             <a href="#contact" data-i18n="contactLink">Contact</a>
         </nav>
 
@@ -295,6 +352,40 @@ footer {
     </p>
 </section>
 
+<!-- PORTFOLIO SECTION -->
+
+<section class="portfolio" id="portfolio">
+    <h2 data-i18n="portfolioTitle">OUR PORTFOLIO</h2>
+    <p data-i18n="portfolioIntro">Take a look at some of our creative work.</p>
+
+    <div class="portfolio-container">
+
+        <div class="portfolio-card">
+            <h3 data-i18n="portfolioProjectTitle">Restaurant Promotional Flyer</h3>
+
+            <div class="portfolio-preview">
+                <img src="tasty-bite-flyer.png"
+                     alt="Tasty Bite Restaurant promotional flyer">
+            </div>
+
+            <p data-i18n="portfolioProjectText">
+                A sample promotional flyer created for a restaurant.
+            </p>
+        </div>
+
+        <div class="portfolio-card">
+            <h3 data-i18n="websiteProjectTitle">Business Website Project</h3>
+            <div class="coming-soon" data-i18n="comingSoon">COMING SOON</div>
+        </div>
+
+        <div class="portfolio-card">
+            <h3 data-i18n="socialProjectTitle">Social Media Design</h3>
+            <div class="coming-soon" data-i18n="comingSoon">COMING SOON</div>
+        </div>
+
+    </div>
+</section>
+
 <section class="contact" id="contact">
     <h2 data-i18n="contactTitle">LET'S WORK TOGETHER</h2>
     <p data-i18n="contactIntro">Ready to take your business online? Get in touch with us.</p>
@@ -343,6 +434,7 @@ en: {
     home: "Home",
     aboutLink: "About Us",
     servicesLink: "Our Services",
+    portfolioLink: "Portfolio",
     contactLink: "Contact",
     welcome: 'WELCOME TO <span class="gold">PIXELBRIDGE</span>',
     tagline: "Connecting Businesses to the Digital World",
@@ -360,6 +452,13 @@ en: {
     storeText: "Helping businesses showcase and sell products online.",
     aboutTitle: "ABOUT PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio helps businesses establish and grow their online presence through creative digital solutions.",
+    portfolioTitle: "OUR PORTFOLIO",
+    portfolioIntro: "Take a look at some of our creative work.",
+    portfolioProjectTitle: "Restaurant Promotional Flyer",
+    portfolioProjectText: "A sample promotional flyer created for a restaurant.",
+    websiteProjectTitle: "Business Website Project",
+    socialProjectTitle: "Social Media Design",
+    comingSoon: "COMING SOON",
     contactTitle: "LET'S WORK TOGETHER",
     contactIntro: "Ready to take your business online? Get in touch with us.",
     nameLabel: "Your Name",
@@ -382,6 +481,7 @@ fr: {
     home: "Accueil",
     aboutLink: "À propos",
     servicesLink: "Nos services",
+    portfolioLink: "Portfolio",
     contactLink: "Contact",
     welcome: 'BIENVENUE CHEZ <span class="gold">PIXELBRIDGE</span>',
     tagline: "Connecter les entreprises au monde numérique",
@@ -399,6 +499,13 @@ fr: {
     storeText: "Nous aidons les entreprises à présenter et vendre leurs produits en ligne.",
     aboutTitle: "À PROPOS DE PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio aide les entreprises à établir et développer leur présence en ligne grâce à des solutions numériques créatives.",
+    portfolioTitle: "NOTRE PORTFOLIO",
+    portfolioIntro: "Découvrez quelques exemples de nos créations.",
+    portfolioProjectTitle: "Flyer promotionnel de restaurant",
+    portfolioProjectText: "Un exemple de flyer promotionnel créé pour un restaurant.",
+    websiteProjectTitle: "Projet de site web professionnel",
+    socialProjectTitle: "Design pour les réseaux sociaux",
+    comingSoon: "BIENTÔT DISPONIBLE",
     contactTitle: "TRAVAILLONS ENSEMBLE",
     contactIntro: "Prêt à développer votre activité en ligne ? Contactez-nous.",
     nameLabel: "Votre nom",
@@ -421,6 +528,7 @@ pt: {
     home: "Início",
     aboutLink: "Sobre nós",
     servicesLink: "Nossos serviços",
+    portfolioLink: "Portfólio",
     contactLink: "Contato",
     welcome: 'BEM-VINDO À <span class="gold">PIXELBRIDGE</span>',
     tagline: "Conectando empresas ao mundo digital",
@@ -438,6 +546,13 @@ pt: {
     storeText: "Ajudamos empresas a apresentar e vender produtos online.",
     aboutTitle: "SOBRE A PIXELBRIDGE",
     aboutText: "A PixelBridge Digital Studio ajuda empresas a estabelecer e expandir sua presença online através de soluções digitais criativas.",
+    portfolioTitle: "NOSSO PORTFÓLIO",
+    portfolioIntro: "Veja alguns exemplos do nosso trabalho criativo.",
+    portfolioProjectTitle: "Flyer promocional de restaurante",
+    portfolioProjectText: "Um exemplo de flyer promocional criado para um restaurante.",
+    websiteProjectTitle: "Projeto de site empresarial",
+    socialProjectTitle: "Design para redes sociais",
+    comingSoon: "EM BREVE",
     contactTitle: "VAMOS TRABALHAR JUNTOS",
     contactIntro: "Pronto para levar sua empresa para o mundo digital? Entre em contato conosco.",
     nameLabel: "Seu nome",
@@ -460,6 +575,7 @@ es: {
     home: "Inicio",
     aboutLink: "Sobre nosotros",
     servicesLink: "Nuestros servicios",
+    portfolioLink: "Portafolio",
     contactLink: "Contacto",
     welcome: 'BIENVENIDO A <span class="gold">PIXELBRIDGE</span>',
     tagline: "Conectando empresas con el mundo digital",
@@ -477,6 +593,13 @@ es: {
     storeText: "Ayudamos a las empresas a mostrar y vender sus productos en línea.",
     aboutTitle: "SOBRE PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio ayuda a las empresas a establecer y desarrollar su presencia en línea mediante soluciones digitales creativas.",
+    portfolioTitle: "NUESTRO PORTAFOLIO",
+    portfolioIntro: "Mira algunos ejemplos de nuestro trabajo creativo.",
+    portfolioProjectTitle: "Folleto promocional de restaurante",
+    portfolioProjectText: "Un ejemplo de folleto promocional creado para un restaurante.",
+    websiteProjectTitle: "Proyecto de sitio web empresarial",
+    socialProjectTitle: "Diseño para redes sociales",
+    comingSoon: "PRÓXIMAMENTE",
     contactTitle: "TRABAJEMOS JUNTOS",
     contactIntro: "¿Listo para llevar tu negocio al mundo digital? Ponte en contacto con nosotros.",
     nameLabel: "Tu nombre",
