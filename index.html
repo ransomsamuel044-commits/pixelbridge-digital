@@ -159,6 +159,8 @@ p {
 }
 
 .service-box h3 { color: #f5bd32; }
+.service-box .service-price { color:#f5bd32; font-weight:bold; line-height:1.8; border-top:1px solid #51411d; margin-top:15px; padding-top:12px; }
+.service-note { max-width:850px; margin:15px auto 0; color:#bbb; font-size:14px; }
 
 .about {
     background: #151515;
@@ -323,24 +325,29 @@ footer {
     <div class="service-container">
         <div class="service-box">
             <h3 data-i18n="websiteTitle">Website Design</h3>
-            <p data-i18n="websiteText">Beautiful and professional websites for businesses.</p>
+            <p data-i18n="websiteText">Professional, mobile-friendly websites that help customers discover your business and contact you.</p>
+            <p class="service-price" data-i18n="websitePrice">1-page website: 50,000 FCFA<br>3-page website: 100,000 FCFA<br>Larger websites: Custom quote</p>
         </div>
 
         <div class="service-box">
             <h3 data-i18n="graphicTitle">Graphic Design</h3>
-            <p data-i18n="graphicText">Attractive flyers, posters and business designs.</p>
+            <p data-i18n="graphicText">Eye-catching flyers, posters and business cards designed to present your brand professionally.</p>
+            <p class="service-price" data-i18n="graphicPrice">Flyer: 5,000 FCFA<br>Poster: 7,500 FCFA<br>Business card: 5,000 FCFA</p>
         </div>
 
         <div class="service-box">
             <h3 data-i18n="socialTitle">Social Media</h3>
-            <p data-i18n="socialText">Helping businesses build their online presence.</p>
+            <p data-i18n="socialText">Consistent, attractive social media content to help your business stay visible and connect with customers.</p>
+            <p class="service-price" data-i18n="socialPrice">5 posts: 20,000 FCFA<br>10 posts: 35,000 FCFA<br>Monthly management: from 50,000 FCFA</p>
         </div>
 
         <div class="service-box">
             <h3 data-i18n="storeTitle">Online Stores</h3>
-            <p data-i18n="storeText">Helping businesses showcase and sell products online.</p>
+            <p data-i18n="storeText">A tailored online shop where customers can browse your products and send orders.</p>
+            <p class="service-price" data-i18n="storePrice">Pricing depends on the features and size of your online store. Contact us for a quote.</p>
         </div>
     </div>
+    <p class="service-note" data-i18n="serviceNote">Prices are introductory starting prices. Final quotes depend on project requirements. Domain, hosting and extra features may be charged separately.</p>
 </section>
 
 <section class="about" id="about">
@@ -389,7 +396,7 @@ footer {
 
 <section class="contact" id="contact">
     <h2 data-i18n="contactTitle">LET'S WORK TOGETHER</h2>
-    <p data-i18n="contactIntro">Ready to take your business online? Get in touch with us.</p>
+    <p data-i18n="contactIntro">Ready to take your business online? Tell us what you need and we will reply on WhatsApp to discuss the next steps.</p>
 
     <form class="contact-form" id="contactForm">
         <label for="name" data-i18n="nameLabel">Your Name</label>
@@ -413,7 +420,7 @@ footer {
         </button>
     </form>
 
-    <p data-i18n="whatsappIntro">Or contact us directly on WhatsApp:</p>
+    <p data-i18n="whatsappIntro">Prefer WhatsApp? Send us a direct message and we will be happy to discuss your project.</p>
 
     <a class="button whatsapp-button"
        href="https://wa.me/2290159535505?text=Hello%20PixelBridge%2C%20I%20am%20interested%20in%20your%20services."
@@ -442,15 +449,20 @@ en: {
     intro: "We create beautiful websites and digital solutions for businesses.",
     contactUs: "Contact Us",
     servicesTitle: "OUR SERVICES",
-    servicesIntro: "We help businesses grow through digital solutions.",
+    servicesIntro: 'We help businesses attract customers and grow through practical digital solutions.',
+    serviceNote: 'Prices are introductory starting prices. Final quotes depend on project requirements. Domain, hosting and extra features may be charged separately.',
     websiteTitle: "Website Design",
-    websiteText: "Beautiful and professional websites for businesses.",
+    websiteText: 'Professional, mobile-friendly websites that help customers discover your business and contact you.',
+    websitePrice: '1-page website: 50,000 FCFA<br>3-page website: 100,000 FCFA<br>Larger websites: Custom quote',
     graphicTitle: "Graphic Design",
-    graphicText: "Attractive flyers, posters and business designs.",
+    graphicText: 'Eye-catching flyers, posters and business cards designed to present your brand professionally.',
+    graphicPrice: 'Flyer: 5,000 FCFA<br>Poster: 7,500 FCFA<br>Business card: 5,000 FCFA',
     socialTitle: "Social Media",
-    socialText: "Helping businesses build their online presence.",
+    socialText: 'Consistent, attractive social media content to help your business stay visible and connect with customers.',
+    socialPrice: '5 posts: 20,000 FCFA<br>10 posts: 35,000 FCFA<br>Monthly management: from 50,000 FCFA',
     storeTitle: "Online Stores",
-    storeText: "Helping businesses showcase and sell products online.",
+    storeText: 'A tailored online shop where customers can browse your products and send orders.',
+    storePrice: 'Pricing depends on the features and size of your online store. Contact us for a quote.',
     aboutTitle: "ABOUT PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio helps businesses establish and grow their online presence through creative digital solutions.",
     portfolioTitle: "OUR PORTFOLIO",
@@ -461,7 +473,7 @@ en: {
     socialProjectTitle: "Social Media Design",
     comingSoon: "COMING SOON",
     contactTitle: "LET'S WORK TOGETHER",
-    contactIntro: "Ready to take your business online? Get in touch with us.",
+    contactIntro: 'Ready to take your business online? Tell us what you need and we will reply on WhatsApp to discuss the next steps.',
     nameLabel: "Your Name",
     namePlaceholder: "Enter your name",
     emailLabel: "Your Email",
@@ -469,7 +481,7 @@ en: {
     messageLabel: "How can we help you?",
     messagePlaceholder: "Tell us about your project...",
     sendButton: "Send Enquiry",
-    whatsappIntro: "Or contact us directly on WhatsApp:",
+    whatsappIntro: 'Prefer WhatsApp? Send us a direct message and we will be happy to discuss your project.',
     whatsappButton: "Chat With Us on WhatsApp",
     copyright: "© 2026 PixelBridge Digital Studio. All Rights Reserved.",
     whatsappGreeting: "Hello PixelBridge Digital Studio!",
@@ -489,15 +501,20 @@ fr: {
     intro: "Nous créons de beaux sites web et des solutions numériques pour les entreprises.",
     contactUs: "Contactez-nous",
     servicesTitle: "NOS SERVICES",
-    servicesIntro: "Nous aidons les entreprises à se développer grâce aux solutions numériques.",
+    servicesIntro: 'Nous aidons les entreprises à attirer des clients et à se développer grâce à des solutions numériques pratiques.',
+    serviceNote: "Les prix indiqués sont des tarifs de départ. Le devis final dépend des besoins du projet. Le domaine, l'hébergement et les fonctionnalités supplémentaires peuvent être facturés séparément.",
     websiteTitle: "Création de sites web",
-    websiteText: "Des sites web beaux et professionnels pour les entreprises.",
+    websiteText: 'Des sites web professionnels et adaptés aux mobiles pour présenter votre activité et permettre aux clients de vous contacter.',
+    websitePrice: "Site d'une page : 50 000 FCFA<br>Site de trois pages : 100 000 FCFA<br>Sites plus grands : sur devis",
     graphicTitle: "Design graphique",
-    graphicText: "Des flyers, affiches et supports professionnels attrayants.",
+    graphicText: 'Des flyers, affiches et cartes de visite attrayants pour présenter votre marque avec professionnalisme.',
+    graphicPrice: 'Flyer : 5 000 FCFA<br>Affiche : 7 500 FCFA<br>Carte de visite : 5 000 FCFA',
     socialTitle: "Réseaux sociaux",
-    socialText: "Nous aidons les entreprises à développer leur présence en ligne.",
+    socialText: 'Des contenus attractifs et réguliers pour améliorer votre visibilité et échanger avec vos clients.',
+    socialPrice: '5 publications : 20 000 FCFA<br>10 publications : 35 000 FCFA<br>Gestion mensuelle : à partir de 50 000 FCFA',
     storeTitle: "Boutiques en ligne",
-    storeText: "Nous aidons les entreprises à présenter et vendre leurs produits en ligne.",
+    storeText: 'Une boutique en ligne adaptée à vos besoins pour présenter vos produits et recevoir des commandes.',
+    storePrice: 'Le tarif dépend des fonctionnalités et de la taille de la boutique. Contactez-nous pour un devis.',
     aboutTitle: "À PROPOS DE PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio aide les entreprises à établir et développer leur présence en ligne grâce à des solutions numériques créatives.",
     portfolioTitle: "NOTRE PORTFOLIO",
@@ -508,7 +525,7 @@ fr: {
     socialProjectTitle: "Design pour les réseaux sociaux",
     comingSoon: "BIENTÔT DISPONIBLE",
     contactTitle: "TRAVAILLONS ENSEMBLE",
-    contactIntro: "Prêt à développer votre activité en ligne ? Contactez-nous.",
+    contactIntro: 'Prêt à développer votre activité en ligne ? Expliquez-nous vos besoins et nous vous répondrons sur WhatsApp pour discuter des prochaines étapes.',
     nameLabel: "Votre nom",
     namePlaceholder: "Entrez votre nom",
     emailLabel: "Votre adresse e-mail",
@@ -516,7 +533,7 @@ fr: {
     messageLabel: "Comment pouvons-nous vous aider ?",
     messagePlaceholder: "Parlez-nous de votre projet...",
     sendButton: "Envoyer la demande",
-    whatsappIntro: "Ou contactez-nous directement sur WhatsApp :",
+    whatsappIntro: 'Vous préférez WhatsApp ? Envoyez-nous un message et nous serons ravis de discuter de votre projet.',
     whatsappButton: "Discutez avec nous sur WhatsApp",
     copyright: "© 2026 PixelBridge Digital Studio. Tous droits réservés.",
     whatsappGreeting: "Bonjour PixelBridge Digital Studio !",
@@ -536,15 +553,20 @@ pt: {
     intro: "Criamos sites modernos e soluções digitais para empresas.",
     contactUs: "Fale conosco",
     servicesTitle: "NOSSOS SERVIÇOS",
-    servicesIntro: "Ajudamos empresas a crescer através de soluções digitais.",
+    servicesIntro: 'Ajudamos empresas a atrair clientes e crescer com soluções digitais práticas.',
+    serviceNote: 'Os preços são valores iniciais. O orçamento final depende dos requisitos do projeto. Domínio, hospedagem e recursos extras podem ser cobrados separadamente.',
     websiteTitle: "Criação de sites",
-    websiteText: "Sites bonitos e profissionais para empresas.",
+    websiteText: 'Sites profissionais e adaptados para celulares, para apresentar sua empresa e facilitar o contato dos clientes.',
+    websitePrice: 'Site de 1 página: 50.000 FCFA<br>Site de 3 páginas: 100.000 FCFA<br>Sites maiores: orçamento personalizado',
     graphicTitle: "Design gráfico",
-    graphicText: "Flyers, cartazes e materiais gráficos atraentes.",
+    graphicText: 'Flyers, cartazes e cartões de visita atraentes para apresentar sua marca profissionalmente.',
+    graphicPrice: 'Flyer: 5.000 FCFA<br>Cartaz: 7.500 FCFA<br>Cartão de visita: 5.000 FCFA',
     socialTitle: "Redes sociais",
-    socialText: "Ajudamos empresas a fortalecer sua presença online.",
+    socialText: 'Conteúdo atraente e regular para aumentar a visibilidade da sua empresa e conectar-se com clientes.',
+    socialPrice: '5 publicações: 20.000 FCFA<br>10 publicações: 35.000 FCFA<br>Gestão mensal: a partir de 50.000 FCFA',
     storeTitle: "Lojas virtuais",
-    storeText: "Ajudamos empresas a apresentar e vender produtos online.",
+    storeText: 'Uma loja virtual personalizada para apresentar seus produtos e receber pedidos.',
+    storePrice: 'O preço depende dos recursos e do tamanho da loja. Entre em contato para um orçamento.',
     aboutTitle: "SOBRE A PIXELBRIDGE",
     aboutText: "A PixelBridge Digital Studio ajuda empresas a estabelecer e expandir sua presença online através de soluções digitais criativas.",
     portfolioTitle: "NOSSO PORTFÓLIO",
@@ -555,7 +577,7 @@ pt: {
     socialProjectTitle: "Design para redes sociais",
     comingSoon: "EM BREVE",
     contactTitle: "VAMOS TRABALHAR JUNTOS",
-    contactIntro: "Pronto para levar sua empresa para o mundo digital? Entre em contato conosco.",
+    contactIntro: 'Quer levar sua empresa para o mundo digital? Conte-nos o que precisa e responderemos pelo WhatsApp para conversar sobre os próximos passos.',
     nameLabel: "Seu nome",
     namePlaceholder: "Digite seu nome",
     emailLabel: "Seu e-mail",
@@ -563,7 +585,7 @@ pt: {
     messageLabel: "Como podemos ajudar?",
     messagePlaceholder: "Conte-nos sobre seu projeto...",
     sendButton: "Enviar mensagem",
-    whatsappIntro: "Ou entre em contato diretamente pelo WhatsApp:",
+    whatsappIntro: 'Prefere WhatsApp? Envie uma mensagem e teremos prazer em conversar sobre seu projeto.',
     whatsappButton: "Converse conosco pelo WhatsApp",
     copyright: "© 2026 PixelBridge Digital Studio. Todos os direitos reservados.",
     whatsappGreeting: "Olá, PixelBridge Digital Studio!",
@@ -583,15 +605,20 @@ es: {
     intro: "Creamos sitios web atractivos y soluciones digitales para empresas.",
     contactUs: "Contáctanos",
     servicesTitle: "NUESTROS SERVICIOS",
-    servicesIntro: "Ayudamos a las empresas a crecer mediante soluciones digitales.",
+    servicesIntro: 'Ayudamos a las empresas a atraer clientes y crecer mediante soluciones digitales prácticas.',
+    serviceNote: 'Los precios son tarifas iniciales. El presupuesto final depende de los requisitos del proyecto. El dominio, el alojamiento y las funciones adicionales pueden cobrarse por separado.',
     websiteTitle: "Diseño web",
-    websiteText: "Sitios web atractivos y profesionales para empresas.",
+    websiteText: 'Sitios web profesionales y adaptados a móviles para presentar tu negocio y facilitar el contacto de los clientes.',
+    websitePrice: 'Sitio web de 1 página: 50.000 FCFA<br>Sitio web de 3 páginas: 100.000 FCFA<br>Webs más grandes: presupuesto personalizado',
     graphicTitle: "Diseño gráfico",
-    graphicText: "Folletos, carteles y diseños empresariales atractivos.",
+    graphicText: 'Folletos, carteles y tarjetas de visita atractivos para presentar tu marca profesionalmente.',
+    graphicPrice: 'Folleto: 5.000 FCFA<br>Cartel: 7.500 FCFA<br>Tarjeta de visita: 5.000 FCFA',
     socialTitle: "Redes sociales",
-    socialText: "Ayudamos a las empresas a desarrollar su presencia en línea.",
+    socialText: 'Contenido atractivo y constante para aumentar la visibilidad de tu negocio y conectar con clientes.',
+    socialPrice: '5 publicaciones: 20.000 FCFA<br>10 publicaciones: 35.000 FCFA<br>Gestión mensual: desde 50.000 FCFA',
     storeTitle: "Tiendas en línea",
-    storeText: "Ayudamos a las empresas a mostrar y vender sus productos en línea.",
+    storeText: 'Una tienda en línea adaptada a tus necesidades para mostrar productos y recibir pedidos.',
+    storePrice: 'El precio depende de las funciones y el tamaño de la tienda. Contáctanos para un presupuesto.',
     aboutTitle: "SOBRE PIXELBRIDGE",
     aboutText: "PixelBridge Digital Studio ayuda a las empresas a establecer y desarrollar su presencia en línea mediante soluciones digitales creativas.",
     portfolioTitle: "NUESTRO PORTAFOLIO",
@@ -602,7 +629,7 @@ es: {
     socialProjectTitle: "Diseño para redes sociales",
     comingSoon: "PRÓXIMAMENTE",
     contactTitle: "TRABAJEMOS JUNTOS",
-    contactIntro: "¿Listo para llevar tu negocio al mundo digital? Ponte en contacto con nosotros.",
+    contactIntro: '¿Listo para llevar tu negocio al mundo digital? Cuéntanos qué necesitas y responderemos por WhatsApp para hablar de los siguientes pasos.',
     nameLabel: "Tu nombre",
     namePlaceholder: "Escribe tu nombre",
     emailLabel: "Tu correo electrónico",
@@ -610,7 +637,7 @@ es: {
     messageLabel: "¿Cómo podemos ayudarte?",
     messagePlaceholder: "Cuéntanos sobre tu proyecto...",
     sendButton: "Enviar consulta",
-    whatsappIntro: "O contáctanos directamente por WhatsApp:",
+    whatsappIntro: '¿Prefieres WhatsApp? Envíanos un mensaje y estaremos encantados de hablar sobre tu proyecto.',
     whatsappButton: "Chatea con nosotros por WhatsApp",
     copyright: "© 2026 PixelBridge Digital Studio. Todos los derechos reservados.",
     whatsappGreeting: "¡Hola, PixelBridge Digital Studio!",
